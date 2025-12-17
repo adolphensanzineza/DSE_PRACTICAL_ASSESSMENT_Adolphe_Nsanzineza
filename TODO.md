@@ -1,0 +1,4 @@
+- [x] Update vehicleController.js to use ES6 import for Vehicle model
+- [x] Change all exports in vehicleController.js to named exports (export const)
+- [x] Update routes/vehicles.js to use named imports from vehicleController.js
+- [x] Update function calls in routes/vehicles.js to use imported functions directly
